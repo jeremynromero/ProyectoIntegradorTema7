@@ -1,0 +1,14 @@
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\bin\Debug\net10.0\ProyectoIntegradorTema7.exe
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\bin\Debug\net10.0\ProyectoIntegradorTema7.deps.json
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\bin\Debug\net10.0\ProyectoIntegradorTema7.runtimeconfig.json
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\bin\Debug\net10.0\ProyectoIntegradorTema7.dll
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\bin\Debug\net10.0\ProyectoIntegradorTema7.pdb
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ProyectoIntegradorTema7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ProyectoIntegradorTema7.AssemblyInfoInputs.cache
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ProyectoIntegradorTema7.AssemblyInfo.cs
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ProyectoIntegradorTema7.csproj.CoreCompileInputs.cache
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ProyectoIntegradorTema7.dll
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\refint\ProyectoIntegradorTema7.dll
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ProyectoIntegradorTema7.pdb
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ProyectoIntegradorTema7.genruntimeconfig.cache
+C:\Users\xjere\OneDrive\Documentos\ProyectoIntegradorTema7\obj\Debug\net10.0\ref\ProyectoIntegradorTema7.dll
